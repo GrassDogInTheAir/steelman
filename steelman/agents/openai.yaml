@@ -1,0 +1,4 @@
+interface:
+  display_name: "Steelman 双向钢人"
+  short_description: "先完成支持与反对双方的钢人论证，再作判断并给出行动建议"
+  default_prompt: "使用 $steelman 对我的想法先做双向钢人论证，只问一个关键问题，等我回答后再作判断。"
